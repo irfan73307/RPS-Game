@@ -1,0 +1,73 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center; /* Horizontal center */
+    align-items: center;     /* Vertical center */
+    flex-direction: column;  /* Stack items vertically */
+    font-family: Arial, sans-serif;
+    background-color: #f606ea; /* optional */
+    text-align: center;
+}
+
+button {
+    width: 100px;
+    height: 100px;
+    margin: 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.gradient-btn {
+    background: linear-gradient(to right, #ff6a00, #ee0979);
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.4s ease, transform 0.3s ease;
+}
+
+.gradient-btn:hover {
+    background: linear-gradient(to right, #ee0979, #ff6a00); /* reversed */
+    transform: scale(1.05);
+}
+
+.boxes {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+#result, #score {
+    margin-top: 20px;
+    font-size: 18px;
+}
+h1{
+    background: linear-gradient(45deg, rgb(56, 157, 252), rgb(190, 193, 99));
+    width:700px;
+    height:50px;
+    border-radius: 5px;
+    text-align: center;
+    padding:8px;
+    color: rgb(0, 0, 0);
+    transition: color 0.5s ease-in-out;
+       
+
+}
+h1:hover {
+    color: rgb(0, 0, 0);
+    background:linear-gradient(45deg,rgba(229, 206, 78, 0.6),#1232)
+}
+p{
+    margin:10px;
+    font-size:20px;
+    font-weight:500;
+}

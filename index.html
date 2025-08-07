@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RPS Game</title>
+    <link rel="stylesheet" href="styles.css" />    
+</head>
+
+<body>
+    <header>
+        <h1>Welcome to Rock Paper Scissor Game</h1>
+        <p>Enjoy it by playing</p>
+        <hr>
+
+
+
+        <p id="result"></p>
+
+        <div class="boxes">
+
+            <button class="gradient-btn" onclick="playgame('rock')" style="background:red">Rock</button>
+
+            <button class="gradient-btn" onclick="playgame('paper')" style="background:black;
+            color:white">Paper</button>
+
+            <button class="gradient-btn" onclick="playgame('scissor')"style="background:green;
+            color:white">Scissor</button>
+
+        </div>
+        <div id="score"></div>
+    </header>
+
+    <script>
+
+        window.alert("We’re so glad you’re here. Play, smile, and enjoy every moment—because you belong. ❤️");
+        let computer=0;
+        let user=0;
+        let tie=0;
+        let result="";
+        let score="";
+         function playgame(playerchoice){
+            const choices=['rock','paper','scissor']
+            const computerchoice=choices[Math.floor(Math.random()*3)];
+
+            if(playerchoice===computerchoice){
+                tie++;
+                result="Its Tie";
+            }
+            else if(
+                (playerchoice==='rock' && computerchoice==='scissor') ||
+                (playerchoice==='paper' && computerchoice==='rock') ||
+                (playerchoice==='scissor' && computerchoice==='paper')
+            )
+            {
+             user++;
+             result="You won ";
+             }    
+            else{
+                computer++;
+                result="You loose";
+            }       
+            score=`User:${user} | Computer:${computer} | Ties:${tie}`;
+            document.getElementById('result').innerHTML=result;
+            document.getElementById('score').innerHTML=score;
+    
+        }
+
+        
+
+    </script>
+    
+</body>
+</html>
