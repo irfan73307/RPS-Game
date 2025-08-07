@@ -15,7 +15,11 @@ body, html {
     background-color: #f606ea; /* optional */
     text-align: center;
 }
-
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
 button {
     width: 100px;
     height: 100px;
@@ -42,8 +46,10 @@ button {
 
 .boxes {
     display: flex;
+    flex-wrap:wrap;
     justify-content: center;
     margin-top: 20px;
+    gap: 10px;
 }
 
 #result, #score {
@@ -70,4 +76,28 @@ p{
     margin:10px;
     font-size:20px;
     font-weight:500;
+}
+
+@media only screen and (max-width: 400px){
+    h1{
+        width:100%;
+        font-size:1.3rem;
+        padding: 7px;
+
+    }
+
+    button{
+        width:80px;
+        height:80px;
+        font-size: 0.8rem;
+    }
+    .boxes{
+        flex-wrap:wrap;
+        gap:10px;
+ 
+
+    }
+    #result,#score{
+        font-size:0.9rem;
+    }
 }
